@@ -1,0 +1,57 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    border: 1px solid red;
+}
+
+body{
+    display: flex;
+}
+
+img {
+    width: 40vw;
+}
+
+form {
+    padding: 20px 0;
+    width: 60vw;
+    background-color: rgb(199, 199, 199);
+}
+
+#secOne{
+    padding: 30px;
+}
+
+#secTwo{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    height: 35vh;
+    padding: 30px;
+    background-color: white;
+    box-shadow: 2px 2px 4px gray;
+}
+
+.secTwoSections{
+    display: flex;
+    gap: 100px;
+}
+
+
+
+#createAccountBtn{
+    color: white;
+    font-weight: 800;
+    background-color: rgb(208, 9, 9);
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+form a {
+    color: rgb(208, 9, 9);
+    text-decoration: none;
+}
+
