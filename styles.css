@@ -3,55 +3,107 @@
     padding: 0;
     box-sizing: border-box;
     font-family: 'Poppins', sans-serif;
-    border: 1px solid red;
 }
 
 body{
     display: flex;
+    justify-content: space-between;
 }
 
-img {
+img{
+    height: 100vh;
     width: 40vw;
 }
 
-form {
-    padding: 20px 0;
+form{
     width: 60vw;
-    background-color: rgb(199, 199, 199);
+    background-color: rgb(218, 215, 215);
 }
 
 #secOne{
-    padding: 30px;
+    padding: 150px 40px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    font-weight: 600;
+    font-size: 1.1rem;
 }
 
 #secTwo{
+    background-color: white;
+    height: 40vh;
+    padding: 40px 40px 0;
+}
+
+#secTwo p{
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+label{
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: rgb(124, 124, 124);
+}
+
+#divider{
+    display: flex;
+    justify-content: start;
+    gap: 70px;
+    align-items: center;
+    height: 75%;
+    font-size: 0.85rem;
+}
+
+.dividerDiv{
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    justify-content: space-evenly;
+}
+
+.dividerDiv div{
+    display: flex;
+    flex-direction: column;
+}
+
+input{
+    font-size: 1.2rem;
+    border-radius: 3px;
+    border: 1px solid rgba(128, 128, 128, 0.3);
+    box-shadow: 0 1px 1px gray;
+}
+
+input:user-valid{
+    border: 2px solid green;
+}
+
+input:active{
+    border: 2px solid blue;
+}
+
+input:user-invalid{
+    border: 2px solid red;
+}
+
+#secThree{
+    margin: 40px;
     display: flex;
     flex-direction: column;
     gap: 15px;
-    height: 35vh;
-    padding: 30px;
-    background-color: white;
-    box-shadow: 2px 2px 4px gray;
 }
 
-.secTwoSections{
-    display: flex;
-    gap: 100px;
-}
-
-
-
-#createAccountBtn{
-    color: white;
-    font-weight: 800;
-    background-color: rgb(208, 9, 9);
+button{
+    width: 9vw;
     padding: 10px;
     border-radius: 5px;
+    color: white;
+    background-color: brown;
     border: none;
 }
 
-form a {
-    color: rgb(208, 9, 9);
+#secThree a{
+    font-weight: 600;
     text-decoration: none;
+    color: brown;
 }
-
