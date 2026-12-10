@@ -2,7 +2,6 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    /*border: 1px solid red;*/
 }
 
 body{
@@ -75,22 +74,22 @@ label{
     flex-direction: column;
 }
 
-input{
+.signUpInput{
     font-size: 1.2rem;
     border-radius: 3px;
     border: 1px solid rgba(128, 128, 128, 0.3);
     box-shadow: 0 1px 1px gray;
 }
 
-input:user-valid{
+.signUpInput:user-valid{
     border: 2px solid green;
 }
 
-input:active{
+.signUpInput:active{
     border: 2px solid blue;
 }
 
-input:user-invalid{
+.signUpInput:user-invalid{
     border: 2px solid red;
 }
 
@@ -128,13 +127,14 @@ input:user-invalid{
     display: grid;
     grid-template-rows: 1fr 2fr;
     box-shadow: 0px 1px 3px gray;
-    padding: 15px;
+    padding: 15px 40px;
 }
 
 .header input {
     background-color: #e3e9f0;
     border-radius: 10px;
-    box-shadow: 0px 0px 0px;
+    border: 0 solid gray;
+    box-shadow: inset 0px 0px 0px gray;
 }
 
 .header img{
@@ -143,12 +143,13 @@ input:user-invalid{
 
 .headerRow1{
     display: flex;
-    justify-content: space-evenly;
+    justify-content: space-between;
 }
 
 .row1col1{
     display: flex;
     gap: 15px;
+    align-items: center;
 }
 
 .row1col1 > input{
@@ -157,7 +158,7 @@ input:user-invalid{
 
 .row1col2{
     display: flex;
-    gap: 15px;
+    gap: 30px;
     align-items: center;
 }
 
@@ -170,17 +171,18 @@ input:user-invalid{
 #hdrrow2-icon{
     display: flex;
     align-items: center;
-    gap: 15px;
+    gap: 20px;
 }
 
 #hdr-btn-con{
     grid-row: 2 / 3;
     display: flex;
-    gap: 20px;
+    gap: 25px;
     align-items: center;
 }
 
 .headerBtn{
+    font-weight: 600;
     border: none;
     border-radius: 20px;
     height: 35px;
@@ -190,28 +192,52 @@ input:user-invalid{
 }
 
 .sidePanel{
+    display: grid;
+    grid-template-rows: repeat(10, 1fr);
     font-weight: 800;
     font-size: 1.2rem;
     grid-area: 1 / 1 / 3 / 2;
     background-color: #1795d5;
     color: #fff;
-    padding: 15px;
+    padding: 15px 30px;
+    gap: 60px;
+}
+
+.sidePanel1{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.sidePanelDashboard{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.iconsSidePanel{
+    display: flex;
+    align-items: center;
+    gap: 30px
 }
 
 .mainContent{
-    margin: 15px;
+    margin: 30px;
     display: grid;
-    grid-template-columns: 3fr 1fr;
-    grid-template-rows: 330px 330px;
-    gap: 15px;
+    grid-template: 40px 330px 30px 330px / 3fr 1fr;
+}
+
+.mainContent > p {
+    align-self: end;
+    margin-bottom: 10px;
+    font-weight: 800;
+    font-size: 1.2rem;
 }
 
 .projects{
-    grid-area: 1 / 1 / 1 / 1;
+    grid-area: 2 / 1 / 3 / 2;
     display: grid;
     grid-template: 1fr 1fr 1fr / 2fr 2fr 1fr;
     gap: 15px;
-
 }
 
 .dashboardCards{
@@ -219,12 +245,18 @@ input:user-invalid{
     flex-direction: column;
     align-items: start;
     background-color: #fff;
-    height: 200px;
+    height: 220px;
     width: 400px;
     text-align: center;
     border-radius: 8px;
+    gap: 10px;
     padding: 30px;
     box-shadow: 0px 2px 3px gray;
+    border-left: 10px solid #f0b524;
+}
+
+.cardContent{
+    color: #7f7f7f;
 }
 
 #dashboardCard1{
@@ -246,30 +278,63 @@ input:user-invalid{
     grid-area: 3 / 2 / 4 / 3;
 }
 
-.announcements{
-    background-color: #fff;
+.cardIcons{
     display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    height: 300px;
-    border-radius: 8px;
-    box-shadow: 0px 1px 3px gray;
-    grid-area: 1 / 2 / 2 / 3;
+    gap: 20px;
 }
 
-.trending{
+.announcements{
+    font-size: 0.9rem;
     background-color: #fff;
     display: flex;
     flex-direction: column;
-    align-items: center;
-    justify-content: center;
+    align-items: start;
+    justify-content: space-between;
+    padding: 20px;
     height: 300px;
     border-radius: 8px;
     box-shadow: 0px 1px 3px gray;
     grid-area: 2 / 2 / 3 / 3;
 }
 
+.announcements > div > p{
+    color: #7f7f7f;
+}
+
+.announcements hr {
+  border: none;
+  border-top: 1px solid #7f7f7f7f;
+  width: 100%;
+  margin: 10px auto;
+}
+
+#trending-p{
+    grid-area: 3 / 2 / 4 / 3;
+}
+
+.trending{
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: space-evenly;
+    padding: 20px;
+    height: 330px;
+    border-radius: 8px;
+    box-shadow: 0px 1px 3px gray;
+    grid-area: 4 / 2 / 5 / 3;
+}
+
+.trending img{
+    border-radius: 50%;
+}
+
 .trendingAccounts{
+    display: flex;
+    gap: 15px;
     padding: 5px;
+}
+
+.trendingProjects{
+    color: #7f7f7f;
 }
