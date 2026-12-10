@@ -153,7 +153,8 @@ label{
 }
 
 .row1col1 > input{
-    height: 25px;
+    padding: 10px;
+    height: 30px;
 }
 
 .row1col2{
@@ -210,6 +211,7 @@ label{
 }
 
 .sidePanelDashboard{
+    font-size: 1.5rem;
     display: flex;
     align-items: center;
     gap: 20px;
